@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe Ribeiro | Desenvolvedor de Software · Protheus e Full Stack</title>
+  <meta name="description" content="Portfólio de Felipe Ribeiro, desenvolvedor de software no Rio de Janeiro. Projetos em TOTVS Protheus (TLPP/ADVPL), Angular, C#/.NET, Java e Python.">
+  <meta property="og:title" content="Felipe Ribeiro | Desenvolvedor de Software">
+  <meta property="og:description" content="Projetos em TOTVS Protheus (TLPP/ADVPL), Angular, C#/.NET, Java e Python.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://feliperibeiro9.github.io/">
+  <meta property="og:image" content="https://feliperibeiro9.github.io/img/portal-protheus.png">
+  <meta name="theme-color" content="#0b2540">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2540'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial' font-size='28' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3EFR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" id="topo">
+    <nav class="nav container" aria-label="Principal">
+      <a class="marca" href="#inicio">Felipe<span>.dev</span></a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#stack">Tecnologias</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a class="menu-contato" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grade">
+        <div class="hero-texto">
+          <p class="etiqueta">Desenvolvedor de Software · Rio de Janeiro</p>
+          <h1>Olá, sou o <span class="destaque">Felipe Ribeiro</span>.</h1>
+          <p class="hero-sub">
+            Desenvolvo sistemas de gestão de ponta a ponta: da regra de negócio no
+            <strong>TOTVS Protheus</strong> (TLPP e ADVPL) até APIs e telas web em
+            <strong>Angular</strong>, <strong>C#/.NET</strong>, <strong>Java</strong> e <strong>Python</strong>.
+          </p>
+          <div class="hero-acoes">
+            <a class="botao botao-primario" href="#projetos">Ver projetos</a>
+            <a class="botao botao-secundario" href="https://github.com/FelipeRibeiro9" target="_blank" rel="noopener">GitHub</a>
+            <a class="botao botao-secundario" href="https://www.linkedin.com/in/felipe-ribeiro09/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <ul class="numeros" aria-label="Resumo">
+            <li><strong>5</strong><span>projetos publicados</span></li>
+            <li><strong>7</strong><span>linguagens nos projetos</span></li>
+            <li><strong>2</strong><span>graduações em TI</span></li>
+          </ul>
+        </div>
+        <div class="hero-foto">
+          <img src="img/felipe.jpg" alt="Foto de Felipe Ribeiro" width="315" height="384">
+          <div class="cartao-codigo" aria-hidden="true">
+            <span class="c-cinza">@Post</span><span class="c-cinza">(</span><span class="c-verde">"/pedidos"</span><span class="c-cinza">)</span><br>
+            <span class="c-azul">method</span> incluir() <span class="c-azul">class</span> PedidosApi
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="secao" id="sobre">
+      <div class="container sobre-grade">
+        <div>
+          <p class="etiqueta">Sobre mim</p>
+          <h2>ERP por dentro, web por fora</h2>
+        </div>
+        <div class="sobre-texto">
+          <p>
+            Sou formado em <strong>Engenharia de Software</strong> e em <strong>Análise e Desenvolvimento de Sistemas</strong>.
+            Na <strong>TOTVS</strong> ganhei experiência com ERPs de gestão e aprendi que, nesse tipo de sistema,
+            o mais importante é respeitar as regras que o ERP já tem: estoque, impostos, TES e pontos de entrada.
+          </p>
+          <p>
+            Por isso meus projetos seguem a mesma linha: código organizado em camadas, regra de negócio
+            testada, integração pelo caminho oficial do sistema e uma interface simples para quem usa no dia a dia.
+            Todos têm README, testes automatizados e CI no GitHub Actions.
+          </p>
+          <ul class="pilares">
+            <li><strong>Regra de negócio primeiro</strong><span>Validações em um lugar só, reaproveitadas por API e ERP.</span></li>
+            <li><strong>Código testável</strong><span>xUnit, pytest, Vitest e PROBAT nos projetos.</span></li>
+            <li><strong>Entrega completa</strong><span>Back-end, front-end, documentação e pipeline.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="secao secao-alt" id="projetos">
+      <div class="container">
+        <p class="etiqueta">Projetos</p>
+        <h2>O que eu construí</h2>
+        <p class="secao-intro">Projetos completos, com código aberto no GitHub. Clique para ver o código ou a demonstração.</p>
+
+        <!-- Destaque: Protheus -->
+        <article class="projeto-destaque">
+          <div class="destaque-imagem">
+            <img src="img/portal-protheus.png" alt="Painel de vendas do Portal Protheus com indicadores, gráfico de pedidos por status e últimos pedidos">
+          </div>
+          <div class="destaque-texto">
+            <span class="selo">Projeto em destaque · ERP</span>
+            <h3>Portal de Vendas integrado ao TOTVS Protheus</h3>
+            <p>
+              Portal web para a equipe comercial consultar clientes e estoque e lançar pedidos de venda
+              direto no Protheus, sem abrir o SmartClient. O pedido chega gravado na SC5/SC6.
+            </p>
+            <ul class="lista-check">
+              <li>API REST em <strong>TLPP</strong> em camadas (api → service → repository → model).</li>
+              <li>Gravação pelo <strong>ExecAuto da MATA410</strong> em transação: TES, impostos e reservas continuam valendo.</li>
+              <li>Mesma validação usada pela API e pelo ponto de entrada <strong>MT410TOK</strong>.</li>
+              <li>Relatório em <strong>TReport</strong> com Embedded SQL.</li>
+              <li>Front-end em <strong>Angular 22 + PO UI</strong>, login OAuth2 do Protheus e padrão do Guia de API TOTVS.</li>
+              <li>27 testes no front-end, testes PROBAT e CI no GitHub Actions.</li>
+            </ul>
+            <ul class="tags" aria-label="Tecnologias">
+              <li>TLPP</li><li>ADVPL</li><li>Protheus</li><li>Angular</li><li>TypeScript</li><li>PO UI</li><li>REST</li>
+            </ul>
+            <div class="projeto-links">
+              <a class="botao botao-primario" href="https://github.com/FelipeRibeiro9/portal-vendas-protheus" target="_blank" rel="noopener">Ver código</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="projetos-grade">
+          <article class="projeto">
+            <div class="projeto-imagem">
+              <img src="img/painel-pedidos.png" alt="Tela de estoque do painel de pedidos com indicadores e lista de produtos">
+            </div>
+            <div class="projeto-corpo">
+              <h3>Painel de Pedidos e Estoque</h3>
+              <p>Front-end em JavaScript puro que consome a API .NET. Sem a API, entra em modo demonstração com as mesmas regras no navegador.</p>
+              <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Acessibilidade</li></ul>
+              <div class="projeto-links">
+                <a href="https://feliperibeiro9.github.io/painel-pedidos-web/" target="_blank" rel="noopener">Demonstração ↗</a>
+                <a href="https://github.com/FelipeRibeiro9/painel-pedidos-web" target="_blank" rel="noopener">Código ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-imagem projeto-imagem-codigo" aria-hidden="true">
+              <div class="camadas">
+                <span class="camada c1">Api <small>controllers · Swagger</small></span>
+                <span class="camada c2">Infrastructure <small>EF Core · SQLite</small></span>
+                <span class="camada c3">Application <small>casos de uso · DTOs</small></span>
+                <span class="camada c4">Domain <small>regras de negócio</small></span>
+              </div>
+            </div>
+            <div class="projeto-corpo">
+              <h3>API de Pedidos e Estoque</h3>
+              <p>API REST em C# / .NET 8 com Clean Architecture: produtos, estoque e pedidos. Confirma o pedido só se houver saldo para todos os itens.</p>
+              <ul class="tags"><li>C#</li><li>.NET 8</li><li>EF Core</li><li>xUnit</li><li>Swagger</li></ul>
+              <div class="projeto-links">
+                <a href="https://github.com/FelipeRibeiro9/api-pedidos-estoque" target="_blank" rel="noopener">Código ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-imagem">
+              <img src="img/relatorio-vendas.png" alt="Relatório de vendas em HTML com indicadores e gráficos">
+            </div>
+            <div class="projeto-corpo">
+              <h3>Relatório de Vendas em Python</h3>
+              <p>Automação que lê CSVs de vendas, limpa os dados, calcula indicadores e gera relatório em Excel (7 abas) e HTML com gráficos.</p>
+              <ul class="tags"><li>Python</li><li>pandas</li><li>openpyxl</li><li>matplotlib</li><li>pytest</li></ul>
+              <div class="projeto-links">
+                <a href="https://github.com/FelipeRibeiro9/relatorio-vendas-python" target="_blank" rel="noopener">Código ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-imagem projeto-imagem-codigo" aria-hidden="true">
+              <pre class="mini-codigo"><span class="c-cinza">@RestController</span>
+<span class="c-cinza">@RequestMapping</span>(<span class="c-verde">"/usuarios"</span>)
+<span class="c-azul">public class</span> UsuarioController {
+  <span class="c-cinza">@GetMapping</span>
+  <span class="c-azul">public</span> List&lt;Usuario&gt; listar()
+}</pre>
+            </div>
+            <div class="projeto-corpo">
+              <h3>API de Usuários em Java</h3>
+              <p>CRUD REST de usuários com Spring Boot e Spring Data JPA, feito como projeto da faculdade.</p>
+              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>JPA</li><li>REST</li></ul>
+              <div class="projeto-links">
+                <a href="https://github.com/FelipeRibeiro9/Portifolio-Unopar" target="_blank" rel="noopener">Código ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="secao" id="stack">
+      <div class="container">
+        <p class="etiqueta">Tecnologias</p>
+        <h2>Com o que eu trabalho</h2>
+        <div class="stack-grade">
+          <div class="stack-bloco">
+            <h3>ERP TOTVS</h3>
+            <ul class="tags"><li>Protheus</li><li>TLPP</li><li>ADVPL</li><li>ExecAuto</li><li>Pontos de entrada</li><li>TReport</li><li>PO UI</li></ul>
+          </div>
+          <div class="stack-bloco">
+            <h3>Back-end</h3>
+            <ul class="tags"><li>C# / .NET</li><li>Java / Spring Boot</li><li>Python</li><li>APIs REST</li><li>Clean Architecture</li></ul>
+          </div>
+          <div class="stack-bloco">
+            <h3>Front-end</h3>
+            <ul class="tags"><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          </div>
+          <div class="stack-bloco">
+            <h3>Dados e qualidade</h3>
+            <ul class="tags"><li>SQL</li><li>EF Core</li><li>pandas</li><li>xUnit</li><li>pytest</li><li>Vitest</li><li>GitHub Actions</li><li>Git</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMAÇÃO ============ -->
+    <section class="secao secao-alt" id="formacao">
+      <div class="container">
+        <p class="etiqueta">Formação</p>
+        <h2>Formação e experiência</h2>
+        <ol class="linha-tempo">
+          <li>
+            <span class="lt-tipo">Experiência</span>
+            <h3>TOTVS</h3>
+            <p>Experiência com ERPs de gestão.</p>
+          </li>
+          <li>
+            <span class="lt-tipo">Graduação · concluída</span>
+            <h3>Engenharia de Software</h3>
+            <p>Bacharelado em Engenharia de Software.</p>
+          </li>
+          <li>
+            <span class="lt-tipo">Tecnólogo · concluído</span>
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p>Curso superior de tecnologia em Análise e Desenvolvimento de Sistemas.</p>
+          </li>
+          <li>
+            <span class="lt-tipo">Idioma</span>
+            <h3>Inglês avançado</h3>
+            <p>Leitura de documentação e comunicação técnica em inglês.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="secao contato" id="contato">
+      <div class="container contato-caixa">
+        <div>
+          <p class="etiqueta etiqueta-clara">Contato</p>
+          <h2>Vamos conversar?</h2>
+          <p>Estou aberto a oportunidades como desenvolvedor Protheus (ADVPL/TLPP) e full stack. Respondo rápido por e-mail ou LinkedIn.</p>
+        </div>
+        <div class="contato-links">
+          <a class="botao botao-claro" href="mailto:feliperibeiro090401@gmail.com">feliperibeiro090401@gmail.com</a>
+          <a class="botao botao-contorno" href="https://www.linkedin.com/in/felipe-ribeiro09/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="botao botao-contorno" href="https://github.com/FelipeRibeiro9" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>© <span id="ano">2026</span> Felipe Ribeiro · Feito com HTML, CSS e JavaScript · <a href="https://github.com/FelipeRibeiro9/FelipeRibeiro9.github.io" target="_blank" rel="noopener">código do site</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
