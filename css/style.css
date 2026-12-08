@@ -41,6 +41,8 @@ ul, ol { list-style: none; }
 .menu .menu-contato { background: var(--ciano); color: var(--azul-escuro); padding: 8px 16px; border-radius: 999px; font-weight: 600; box-shadow: none; }
 .menu .menu-contato:hover { color: var(--azul-escuro); background: #67e8f9; }
 .menu .idioma { border: 1px solid rgba(255, 255, 255, .35); padding: 6px 12px; border-radius: 999px; font-size: .85rem; font-weight: 700; letter-spacing: .5px; }
+.menu .idioma { display: inline-flex; align-items: center; gap: 7px; }
+.bandeira { display: block; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .25); }
 .menu .idioma:hover { background: rgba(255, 255, 255, .12); }
 .menu-botao { display: none; background: none; border: 0; cursor: pointer; padding: 8px; }
 .menu-botao span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; transition: .2s; }
@@ -175,6 +177,7 @@ ul, ol { list-style: none; }
   .menu.aberto { display: flex; }
   .menu a { display: block; padding: 12px 0; }
   .menu .menu-contato { text-align: center; margin-top: 8px; }
+  .menu .idioma { margin-top: 12px; padding: 8px 14px; }
   .hero { padding: 48px 0 64px; }
   .secao { padding: 64px 0; }
   .projetos-grade, .stack-grade, .linha-tempo { grid-template-columns: 1fr; }
