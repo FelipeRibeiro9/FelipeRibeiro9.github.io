@@ -5,7 +5,7 @@ const menu = document.getElementById('menu');
 botaoMenu.addEventListener('click', () => {
   const aberto = menu.classList.toggle('aberto');
   botaoMenu.setAttribute('aria-expanded', String(aberto));
-  botaoMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+  botaoMenu.setAttribute('aria-label', aberto ? botaoMenu.dataset.fechar : botaoMenu.dataset.abrir);
 });
 
 menu.addEventListener('click', (e) => {
@@ -20,7 +20,7 @@ const topo = document.getElementById('topo');
 window.addEventListener('scroll', () => topo.classList.toggle('rolou', window.scrollY > 10), { passive: true });
 
 // Link ativo conforme a seção visível
-const links = [...menu.querySelectorAll('a')];
+const links = [...menu.querySelectorAll('a[href^="#"]')];
 const secoes = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
 
 const observadorSecao = new IntersectionObserver((entradas) => {

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe Ribeiro | Software Engineer · Protheus and Full Stack</title>
+  <meta name="description" content="Portfolio of Felipe Ribeiro, software engineer in Rio de Janeiro, Brazil. Projects in TOTVS Protheus (TLPP/ADVPL), Angular, C#/.NET, Java and Python.">
+  <meta property="og:title" content="Felipe Ribeiro | Software Engineer">
+  <meta property="og:description" content="Projects in TOTVS Protheus (TLPP/ADVPL), Angular, C#/.NET, Java and Python.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://feliperibeiro9.github.io/en/">
+  <meta property="og:image" content="https://feliperibeiro9.github.io/img/portal-protheus.png">
+  <meta name="theme-color" content="#0b2540">
+  <link rel="alternate" hreflang="pt-BR" href="https://feliperibeiro9.github.io/">
+  <link rel="alternate" hreflang="en" href="https://feliperibeiro9.github.io/en/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2540'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial' font-size='28' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3EFR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Skip to content</a>
+
+  <header class="topo" id="topo">
+    <nav class="nav container" aria-label="Main">
+      <a class="marca" href="#inicio">Felipe<span>.dev</span></a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-abrir="Open menu" data-fechar="Close menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a href="#sobre">About</a></li>
+        <li><a href="#projetos">Projects</a></li>
+        <li><a href="#stack">Skills</a></li>
+        <li><a href="#formacao">Education</a></li>
+        <li><a class="menu-contato" href="#contato">Contact</a></li>
+        <li><a class="idioma" href="../" hreflang="pt-BR" lang="pt-BR" title="Versão em português" aria-label="Versão em português">PT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grade">
+        <div class="hero-texto">
+          <p class="etiqueta">Software Engineer · Rio de Janeiro, Brazil</p>
+          <h1>Hi, I'm <span class="destaque">Felipe Ribeiro</span>.</h1>
+          <p class="hero-sub">
+            I build business software end to end: from business rules inside
+            <strong>TOTVS Protheus</strong> (TLPP and ADVPL) to APIs and web apps in
+            <strong>Angular</strong>, <strong>C#/.NET</strong>, <strong>Java</strong> and <strong>Python</strong>.
+          </p>
+          <div class="hero-acoes">
+            <a class="botao botao-primario" href="#projetos">See projects</a>
+            <a class="botao botao-secundario" href="https://github.com/FelipeRibeiro9" target="_blank" rel="noopener">GitHub</a>
+            <a class="botao botao-secundario" href="https://www.linkedin.com/in/felipe-ribeiro09/?locale=en-US" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <ul class="numeros" aria-label="Highlights">
+            <li><strong>5</strong><span>published projects</span></li>
+            <li><strong>7</strong><span>languages across projects</span></li>
+            <li><strong>2</strong><span>degrees in IT</span></li>
+          </ul>
+        </div>
+        <div class="hero-foto">
+          <img src="../img/felipe.jpg" alt="Photo of Felipe Ribeiro" width="315" height="384">
+          <div class="cartao-codigo" aria-hidden="true">
+            <span class="c-cinza">@Post</span><span class="c-cinza">(</span><span class="c-verde">"/pedidos"</span><span class="c-cinza">)</span><br>
+            <span class="c-azul">method</span> incluir() <span class="c-azul">class</span> PedidosApi
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="secao" id="sobre">
+      <div class="container sobre-grade">
+        <div>
+          <p class="etiqueta">About me</p>
+          <h2>ERP on the inside, web on the outside</h2>
+        </div>
+        <div class="sobre-texto">
+          <p>
+            I hold a <strong>B.S. in Software Engineering</strong> and an <strong>A.S. in Systems Analysis and Development</strong>.
+            At <strong>TOTVS</strong>, the largest ERP provider in Latin America, I gained experience with business management systems
+            and learned that the most important thing is to respect the rules the ERP already enforces: stock, taxes, TES and entry points.
+          </p>
+          <p>
+            That is why my projects follow the same approach: layered code, tested business rules,
+            integration through the system's supported routines and a simple interface for everyday users.
+            Every project has a README, automated tests and CI on GitHub Actions.
+          </p>
+          <ul class="pilares">
+            <li><strong>Business rules first</strong><span>Validation lives in one place, shared by the API and the ERP.</span></li>
+            <li><strong>Testable code</strong><span>xUnit, pytest, Vitest and PROBAT across projects.</span></li>
+            <li><strong>Full delivery</strong><span>Back end, front end, documentation and pipeline.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="secao secao-alt" id="projetos">
+      <div class="container">
+        <p class="etiqueta">Projects</p>
+        <h2>What I've built</h2>
+        <p class="secao-intro">Complete projects with open source code on GitHub. Click to see the code or the live demo.</p>
+
+        <article class="projeto-destaque">
+          <div class="destaque-imagem">
+            <img src="../img/portal-protheus.png" alt="Sales dashboard of the Protheus portal with KPIs, orders-by-status chart and latest orders">
+          </div>
+          <div class="destaque-texto">
+            <span class="selo">Featured project · ERP</span>
+            <h3>Sales Portal integrated with TOTVS Protheus</h3>
+            <p>
+              A web portal where sales teams look up customers and stock and create sales orders
+              directly in Protheus, without opening SmartClient. Orders are saved to SC5/SC6.
+            </p>
+            <ul class="lista-check">
+              <li>Layered REST API in <strong>TLPP</strong> (api → service → repository → model).</li>
+              <li>Orders written through the <strong>MATA410 ExecAuto</strong> inside a transaction, so TES, taxes and reservations still apply.</li>
+              <li>The same validation is used by the API and by the <strong>MT410TOK</strong> entry point.</li>
+              <li><strong>TReport</strong> report with Embedded SQL.</li>
+              <li><strong>Angular 22 + PO UI</strong> front end, Protheus OAuth2 login and TOTVS API guide standards.</li>
+              <li>27 front-end tests, PROBAT tests and CI on GitHub Actions.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>TLPP</li><li>ADVPL</li><li>Protheus</li><li>Angular</li><li>TypeScript</li><li>PO UI</li><li>REST</li>
+            </ul>
+            <div class="projeto-links">
+              <a class="botao botao-primario" href="https://github.com/FelipeRibeiro9/portal-vendas-protheus" target="_blank" rel="noopener">View code</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="projetos-grade">
+          <article class="projeto">
+            <div class="projeto-imagem">
+              <img src="../img/painel-pedidos.png" alt="Inventory screen of the orders dashboard with KPIs and product list">
+            </div>
+            <div class="projeto-corpo">
+              <h3>Orders &amp; Inventory Dashboard</h3>
+              <p>Vanilla JavaScript front end that consumes the .NET API. Without the API, it switches to a demo mode that runs the same rules in the browser.</p>
+              <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Accessibility</li></ul>
+              <div class="projeto-links">
+                <a href="https://feliperibeiro9.github.io/painel-pedidos-web/" target="_blank" rel="noopener">Live demo ↗</a>
+                <a href="https://github.com/FelipeRibeiro9/painel-pedidos-web" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-imagem projeto-imagem-codigo" aria-hidden="true">
+              <div class="camadas">
+                <span class="camada c1">Api <small>controllers · Swagger</small></span>
+                <span class="camada c2">Infrastructure <small>EF Core · SQLite</small></span>
+                <span class="camada c3">Application <small>use cases · DTOs</small></span>
+                <span class="camada c4">Domain <small>business rules</small></span>
+              </div>
+            </div>
+            <div class="projeto-corpo">
+              <h3>Orders &amp; Inventory API</h3>
+              <p>REST API in C# / .NET 8 with Clean Architecture for products, stock and orders. An order is confirmed only when every item has enough stock.</p>
+              <ul class="tags"><li>C#</li><li>.NET 8</li><li>EF Core</li><li>xUnit</li><li>Swagger</li></ul>
+              <div class="projeto-links">
+                <a href="https://github.com/FelipeRibeiro9/api-pedidos-estoque" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-imagem">
+              <img src="../img/relatorio-vendas.png" alt="HTML sales report with KPIs and charts">
+            </div>
+            <div class="projeto-corpo">
+              <h3>Sales Report Automation in Python</h3>
+              <p>Reads sales CSV files, cleans the data, calculates KPIs and generates an Excel report (7 sheets) and an HTML report with charts.</p>
+              <ul class="tags"><li>Python</li><li>pandas</li><li>openpyxl</li><li>matplotlib</li><li>pytest</li></ul>
+              <div class="projeto-links">
+                <a href="https://github.com/FelipeRibeiro9/relatorio-vendas-python" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-imagem projeto-imagem-codigo" aria-hidden="true">
+              <pre class="mini-codigo"><span class="c-cinza">@RestController</span>
+<span class="c-cinza">@RequestMapping</span>(<span class="c-verde">"/usuarios"</span>)
+<span class="c-azul">public class</span> UsuarioController {
+  <span class="c-cinza">@GetMapping</span>
+  <span class="c-azul">public</span> List&lt;Usuario&gt; listar()
+}</pre>
+            </div>
+            <div class="projeto-corpo">
+              <h3>Users API in Java</h3>
+              <p>CRUD REST API for users with Spring Boot and Spring Data JPA, built as a university project.</p>
+              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>JPA</li><li>REST</li></ul>
+              <div class="projeto-links">
+                <a href="https://github.com/FelipeRibeiro9/Portifolio-Unopar" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="secao" id="stack">
+      <div class="container">
+        <p class="etiqueta">Skills</p>
+        <h2>What I work with</h2>
+        <div class="stack-grade">
+          <div class="stack-bloco">
+            <h3>TOTVS ERP</h3>
+            <ul class="tags"><li>Protheus</li><li>TLPP</li><li>ADVPL</li><li>ExecAuto</li><li>Entry points</li><li>TReport</li><li>PO UI</li></ul>
+          </div>
+          <div class="stack-bloco">
+            <h3>Back end</h3>
+            <ul class="tags"><li>C# / .NET</li><li>Java / Spring Boot</li><li>Python</li><li>REST APIs</li><li>Clean Architecture</li></ul>
+          </div>
+          <div class="stack-bloco">
+            <h3>Front end</h3>
+            <ul class="tags"><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          </div>
+          <div class="stack-bloco">
+            <h3>Data &amp; quality</h3>
+            <ul class="tags"><li>SQL</li><li>EF Core</li><li>pandas</li><li>xUnit</li><li>pytest</li><li>Vitest</li><li>GitHub Actions</li><li>Git</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="secao secao-alt" id="formacao">
+      <div class="container">
+        <p class="etiqueta">Education</p>
+        <h2>Education and experience</h2>
+        <ol class="linha-tempo">
+          <li>
+            <span class="lt-tipo">Experience</span>
+            <h3>TOTVS</h3>
+            <p>Experience with ERP business management systems.</p>
+          </li>
+          <li>
+            <span class="lt-tipo">Bachelor's degree · completed</span>
+            <h3>Software Engineering</h3>
+            <p>B.S. in Software Engineering.</p>
+          </li>
+          <li>
+            <span class="lt-tipo">Associate degree · completed</span>
+            <h3>Systems Analysis and Development</h3>
+            <p>A.S. in Systems Analysis and Development.</p>
+          </li>
+          <li>
+            <span class="lt-tipo">Languages</span>
+            <h3>Portuguese and English</h3>
+            <p>Native Portuguese and advanced English for documentation and technical communication.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="secao contato" id="contato">
+      <div class="container contato-caixa">
+        <div>
+          <p class="etiqueta etiqueta-clara">Contact</p>
+          <h2>Let's talk</h2>
+          <p>I'm open to opportunities as a Protheus developer (ADVPL/TLPP) and full stack engineer. Reach me by email or LinkedIn.</p>
+        </div>
+        <div class="contato-links">
+          <a class="botao botao-claro" href="mailto:feliperibeiro090401@gmail.com">feliperibeiro090401@gmail.com</a>
+          <a class="botao botao-contorno" href="https://www.linkedin.com/in/felipe-ribeiro09/?locale=en-US" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="botao botao-contorno" href="https://github.com/FelipeRibeiro9" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>© <span id="ano">2026</span> Felipe Ribeiro · Built with HTML, CSS and JavaScript · <a href="https://github.com/FelipeRibeiro9/FelipeRibeiro9.github.io" target="_blank" rel="noopener">site source</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
